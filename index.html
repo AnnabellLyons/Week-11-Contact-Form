@@ -1,6 +1,6 @@
 <html lang="en">
 <head>
-  <title>Annabell Lyons | Portfolio</title>
+  <title>Annabell Lyons | Contact</title>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
@@ -11,99 +11,69 @@
 </head>
 <body>
 
-  <!-- Navigation -->
+  <!-- Header and nav -->
   <header class="w3-container w3-padding-16 site-header">
     <div class="w3-bar">
-      <a href="#about" class="w3-bar-item w3-button site-title">Annabell Lyons</a>
+      <a href="index.html#about" class="w3-bar-item w3-button site-title">Annabell Lyons</a>
       <nav class="w3-right">
-        <a href="#about" class="w3-bar-item w3-button">About Me</a>
-        <a href="#designs" class="w3-bar-item w3-button">Designs</a>
+        <a href="index.html#about" class="w3-bar-item w3-button">About Me</a>
+        <a href="index.html#designs" class="w3-bar-item w3-button">Designs</a>
         <a href="resume.html" class="w3-bar-item w3-button">Resume</a>
-        <a href="#contact" class="w3-bar-item w3-button">Contact</a>
+        <a href="contact.html" class="w3-bar-item w3-button">Contact</a>
       </nav>
     </div>
   </header>
 
-  <!-- About Me -->
-  <section id="about" class="w3-container w3-content w3-center w3-padding-32">
-    <img src="assets/headshot.jpg" alt="Annabell Lyons" class="headshot">
-    <h1>Annabell Lyons</h1>
-    <p class="bio-text">
-      Communication Design student at City Tech focusing on packaging and brand identity.
-    </p>
-  </section>
+  <!-- Main contact form section -->
+  <main class="w3-container w3-content w3-padding-32 contact-wrap">
+    <div class="fcf-body">
+      <div id="fcf-form">
+        <h2 class="fcf-h3">Get in Touch</h2>
+        <p class="contact-note">Questions about my work, packaging projects, or opportunities? Send a note below.</p>
 
-  <!-- Designs -->
-  <section id="designs" class="w3-container w3-content w3-padding-32">
-    <h2 class="w3-center">Designs</h2>
+        <form id="fcf-form-id" class="fcf-form-class" action="https://api.web3forms.com/submit" method="POST">
+          <input type="hidden" name="access_key" value="98766c1a-94ad-48ec-9ec0-56ee6d3ee951">
+          <input type="hidden" name="subject" value="Portfolio Inquiry from Annabell Lyons Site">
 
-    <div class="w3-row-padding w3-margin-top">
-      <div class="w3-col s12 m6 l6">
-        <img src="assets/Screenshot 2026-10-22 000258.png" alt="Design 1" class="design-img">
-      </div>
-      <div class="w3-col s12 m6 l6">
-        <h3>Design 1</h3>
-        <p></p>
+          <div class="fcf-form-group">
+            <label for="Name" class="fcf-label">Name</label>
+            <div class="fcf-input-group">
+              <input type="text" id="Name" name="Name" class="fcf-form-control" placeholder="Your name" required>
+            </div>
+          </div>
+
+          <div class="fcf-form-group">
+            <label for="Email" class="fcf-label">Email</label>
+            <div class="fcf-input-group">
+              <input type="email" id="Email" name="Email" class="fcf-form-control" placeholder="you@example.com" required>
+            </div>
+          </div>
+
+          <div class="fcf-form-group">
+            <label for="Topic" class="fcf-label">What is this about?</label>
+            <div class="fcf-input-group">
+              <select id="Topic" name="Topic" class="fcf-form-control">
+                <option value="Design / Packaging Project">Design / Packaging Project</option>
+                <option value="Job or Internship">Job or Internship</option>
+                <option value="General Question">General Question</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="fcf-form-group">
+            <label for="Message" class="fcf-label">Message</label>
+            <div class="fcf-input-group">
+              <textarea id="Message" name="Message" class="fcf-form-control" rows="6" maxlength="3000" placeholder="Write your message here..." required></textarea>
+            </div>
+          </div>
+
+          <div class="fcf-form-group">
+            <button type="submit" id="fcf-button" class="fcf-btn fcf-btn-primary fcf-btn-lg fcf-btn-block">Send Message</button>
+          </div>
+        </form>
       </div>
     </div>
-
-    <div class="w3-row-padding w3-margin-top">
-      <div class="w3-col s12 m6 l6">
-        <img src="assets/cosmetic-jar-mockup.png" alt="Design 2" class="design-img">
-      </div>
-      <div class="w3-col s12 m6 l6">
-        <h3>Design 2</h3>
-        <p></p>
-      </div>
-    </div>
-
-    <div class="w3-row-padding w3-margin-top">
-      <div class="w3-col s12 m6 l6">
-        <img src="assets/07_LyonsAnnabell_Posterfinalai (1).jpg" alt="Design 3" class="design-img">
-      </div>
-      <div class="w3-col s12 m6 l6">
-        <h3>Design 3</h3>
-        <p></p>
-      </div>
-    </div>
-
-    <div class="w3-row-padding w3-margin-top">
-      <div class="w3-col s12 m6 l6">
-        <img src="assets/10_LyonsA_CoverFinial.png" alt="Design 4" class="design-img">
-      </div>
-      <div class="w3-col s12 m6 l6">
-        <h3>Design 4</h3>
-        <p></p>
-      </div>
-    </div>
-
-    <div class="w3-row-padding w3-margin-top">
-      <div class="w3-col s12 m6 l6">
-        <img src="assets/CowBoy1 (2)-Recovered.jpg" alt="Design 5" class="design-img">
-      </div>
-      <div class="w3-col s12 m6 l6">
-        <h3>Design 5</h3>
-        <p></p>
-      </div>
-    </div>
-
-    <div class="w3-row-padding w3-margin-top">
-      <div class="w3-col s12 m6 l6">
-        <img src="assets/Screenshot 2026-02-19 130956.png" alt="Design 6" class="design-img">
-      </div>
-      <div class="w3-col s12 m6 l6">
-        <h3>Design 6</h3>
-        <p></p>
-      </div>
-    </div>
-  </section>
-
-  <!-- Contact -->
-  <section id="contact" class="w3-container w3-content w3-center w3-padding-32">
-    <h2>Contact</h2>
-    <p>Email: Lyonsannabell@yahoo.com</p>
-    <p>Brooklyn, NY</p>
-  </section>
+  </main>
 
   <!-- Footer -->
   <footer class="w3-container w3-center w3-padding-16 site-footer">
